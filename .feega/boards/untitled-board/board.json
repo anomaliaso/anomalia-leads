@@ -1,0 +1,7 @@
+{
+  "title": "Untitled board",
+  "items": [
+    {"id":"image-a6tdrw","kind":"image","x":360,"y":184,"w":480,"h":333,"author":null,"source":"image-a6tdrw.webp"},
+    {"id":"text-pworxm","kind":"text","x":880,"y":320,"w":280,"h":60,"author":null,"source":"text-pworxm.txt"}
+  ]
+}
