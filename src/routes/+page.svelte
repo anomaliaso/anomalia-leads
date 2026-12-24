@@ -184,7 +184,7 @@
 		<div>
 			<Badge variant="outline" class="mb-6 font-normal">Reddit · Threads · X · LinkedIn</Badge>
 
-			<h1 class="font-medium tracking-tight text-5xl text-balance sm:text-6xl text-center text-[var(--primary)]">
+			<h1 class="font-semibold tracking-tight text-4xl text-balance sm:text-6xl text-left text-[#fafafa]">
 				Someone is already looking for what you sell
 			</h1>
 
